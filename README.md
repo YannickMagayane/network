@@ -1,19 +1,19 @@
-# Partage de fichiers et journal d'intrusions
+# File Sharing and Intrusion Log
 
-API REST de partage de fichiers avec un journal de détection d'intrusions.
+File sharing REST API with an intrusion detection log.
 
-## Fonctionnalités
+## Features
 
-- Inscription et connexion (JWT)
-- Envoi et gestion de fichiers
-- Journal de détection d'intrusions (API)
-- Dépendances pour lire PDF et Word, et pour l'analyse réseau (Scapy)
+- Sign-up and login (JWT)
+- File upload and management
+- Intrusion detection log (API)
+- Dependencies to read PDF and Word files and to analyze network traffic (Scapy)
 
-## Technologies
+## Tech stack
 
 Django 5.0.3, Django REST Framework, JWT (Simple JWT), SQLite
 
-## Lancer le projet en local
+## Run it locally
 
 ```bash
 git clone https://github.com/YannickMagayane/network.git
@@ -25,15 +25,15 @@ python manage.py createsuperuser
 python manage.py runserver
 ```
 
-## Organisation du code
+## Code layout
 
 - `network/`
 - `project/`
 
-## Auteur
+## Author
 
-**Yannick Magayane**, ingénieur logiciel et data scientist à Lubumbashi (RD Congo)
+**Yannick Magayane**, software engineer and data scientist in Lubumbashi, DR Congo
 
-- E-mail : [yannickmagayaneyannick@gmail.com](mailto:yannickmagayaneyannick@gmail.com)
-- LinkedIn : [yannick-magayane](https://www.linkedin.com/in/yannick-magayane-8509ba1ab/)
-- GitHub : [YannickMagayane](https://github.com/YannickMagayane)
+- Email: [yannickmagayaneyannick@gmail.com](mailto:yannickmagayaneyannick@gmail.com)
+- LinkedIn: [yannick-magayane](https://www.linkedin.com/in/yannick-magayane-8509ba1ab/)
+- GitHub: [YannickMagayane](https://github.com/YannickMagayane)
