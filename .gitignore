@@ -1,0 +1,5 @@
+
+# Local database, uploaded files and archives
+db.sqlite3
+media/
+*.zip
